@@ -27,7 +27,7 @@ const EPISODIOS_INICIAIS = [
         id: "ep-01",
         numero: "01",
         titulo: "Carros elétricos x combustão",
-        convidados: "Renou e Pimenta",
+        convidados: "Renou",
         categoria: "MERCADO",
         data: "14 NOV 2026",
         duracao: "45 MIN",
