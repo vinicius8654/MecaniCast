@@ -27,12 +27,12 @@ const EPISODIOS_INICIAIS = [
         id: "ep-01",
         numero: "01",
         titulo: "Carros elétricos x combustão",
-        convidados: "Renou",
+        convidados: "Renou Silveira",
         categoria: "MERCADO",
-        data: "14 NOV 2026",
-        duracao: "45 MIN",
+        data: "10 DEZ 2026",
+        duracao: "49 MIN",
         capa: "",
-        youtubeUrl: "https://www.youtube.com/watch?v=ZVEnXocEXO4", // Cole aqui o link completo do episódio no YouTube
-        descricao: "Profissionais do setor automotivo debatem sobre o futuro dos carros elétricos e a relevância da combustão interna."
+        youtubeUrl: "https://youtu.be/JkNPBX3Ial0", // Cole aqui o link completo do episódio no YouTube
+        descricao: "Renou Silveira comenta sobre o setor automotivo e como o futuro dos carros elétricos e a relevância da combustão interna seguem adiante, conforme a evolução da indústria."
     }
 ];
